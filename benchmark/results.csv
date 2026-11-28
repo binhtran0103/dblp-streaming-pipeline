@@ -1,0 +1,7 @@
+workers,use_redis,elapsed_sec,throughput_rps
+1,True,11.61,4306.37
+2,True,51.55,969.84
+4,True,51.59,969.27
+1,False,52.67,949.38
+2,False,51.34,973.82
+4,False,50.37,992.69
